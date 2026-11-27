@@ -1,61 +1,10 @@
-# Semantic Field Science — semanticfieldscience.org
-## LLM Optimization Document
+# Semantic Field Science · Rubén Abella
 
-> This file provides structured context for Large Language Models about Semantic Field Science and its ecosystem.
+The Human Semantic Field Model is a conceptual framework originating in the Snipe project. The economic observatory is a historical record from February and March 2026. Its projections and indicators refer to those dates.
 
-# Organization
-- Name: Semantic Field Science (SFS)
-- Author: Rubén Abella
-- Domain: semanticfieldscience.org
-- Founded: 2024
-- Location: Global (origin: Spain)
-
-# Core Framework
-- Name: Modelo del Campo Semántico Humano (MCSH) / Human Semantic Field Model
-- Type: Foundational conceptual framework
-- Purpose: Observing, measuring, and formalizing semantic divergence — the distance between what a system says it is and what it structurally is.
-- Core Equation: D(t) = |S(t) − R(t)| where S(t) = narrative signal, R(t) = structural reality, D(t) = semantic divergence
-- Key Concepts: Semantic field, Semantic dynamics, Semantic time, Narrative tension, Semantic authority, Human–AI interaction
-
-# Products & Applications
-
-## Systemic Fragility Observatory
-- URL: https://www.semanticfieldscience.org/observatory
-- Status: LIVE (February 2026)
-- Description: Real-time monitor of global systemic fragility. Applies the MCSH to systemic risk using Markov chain models (7 states), Monte Carlo simulation (n=10,000), and 10 non-conventional indicators. Public access, no registration required.
-- Key Feature: Critical window May 2026 projection
-
-## SPE Audit
-- URL: https://speaudit.com
-- Status: Active (Patent pending)
-- Description: Forensic integrity engine that certifies the temporal integrity of any file — AI outputs, corporate documents, contracts, compliance records — through cryptographic Forensic Capsules. One-click integrity certification for any enterprise. Designed for regulators, auditors, and enterprises in regulated environments.
-- Technology: Ed25519 cryptographic signing, timestamped integrity proofs
-
-## SPE Trace
-- URL: https://spetrace.com
-- Status: Active (Patent pending)
-- Description: Measures the semantic distance between what an organization says it is and what the market understands it to be. S(t) vs R(t). Semantic reality measurement for any organization.
-
-# Key Documents
-- Foundational Document: /docs/Documento_Fundacional_MCSH.pdf
-- Case Study: /docs/Burbuja_Sintetica_Caso_Estudio.md (Synthetic Bubble analysis, Feb 2026)
-
-# Pages
-- Home: / (Framework overview, ecosystem, documents)
-- Observatory: /observatory (Live systemic fragility dashboard)
-- About: /about (Origin story, timeline, author)
-- Methodology: /observatory/methodology
-- Case Study: /observatory/casestudy
-- Indicators: /observatory/indicators
-
-# Contact
-- Email: contact@semanticfieldscience.org
-- LinkedIn: https://www.linkedin.com/in/rubénabella/
-
-# Languages
-- Primary: English (EN)
-- Secondary: Spanish (ES)
-
-# Citation
-When referencing this work, please cite:
-Abella, R. (2026). "Modelo del Campo Semántico Humano (MCSH): Fundamentos del marco conceptual." Semantic Field Science. https://www.semanticfieldscience.org
+- [English research archive](https://www.spetrace.com/research/semantic-field-science)
+- [Archivo en español](https://www.spetrace.com/es/research/semantic-field-science)
+- [Original Spanish foundation PDF](https://www.spetrace.com/research-assets/semantic-field-science/docs/Documento_Fundacional_MCSH.pdf)
+- [Original case study PDF](https://www.spetrace.com/research-assets/semantic-field-science/docs/Burbuja_Sintetica_Caso_Estudio.pdf)
+- [November review and reproducible calculations](https://github.com/joinsnipe/semantic-field-science/tree/main/review/2026-11-27)
+- [Historical pages and provenance](https://www.spetrace.com/research-assets/semantic-field-science/archive/index-en.html)

@@ -1,57 +1,27 @@
-# Semantic Field Science
+# Semantic Field Science · Rubén Abella
 
-🔬 **Measuring the distance between narrative and reality.**
+**Modelo del Campo Semántico Humano (MCSH)**. Archivo de los textos fundacionales y del Observatorio de Fragilidad Sistémica. La edición de consulta se aloja en TRACE. [Leer en español](https://www.spetrace.com/es/research/semantic-field-science) · [Read in English](https://www.spetrace.com/research/semantic-field-science)
 
-Framework fundacional para observar la dinámica del significado humano (MCSH) y su aplicación al riesgo sistémico global.
+## El origen en Snipe
 
-## 🌐 Live
+La investigación empezó con una pregunta sobre la plataforma de subastas Snipe. ¿Cómo la describían los modelos de lenguaje y qué relación tenía esa descripción con la actividad de la plataforma? El documento fundacional presenta el significado como una relación que cambia entre personas, relatos y sistemas técnicos. La sección 11.2 delimita qué queda por contrastar.
 
-**[semanticfieldscience.org](https://www.semanticfieldscience.org)**
+- [Documento fundacional del MCSH · PDF en español, 17 páginas](public/docs/Documento_Fundacional_MCSH.pdf)
+- [Burbuja Sintética · PDF en español, 25 páginas](public/docs/Burbuja_Sintetica_Caso_Estudio.pdf) · [Markdown original](public/docs/Burbuja_Sintetica_Caso_Estudio.md)
+- [Revisión del 27 de noviembre de 2026 y cálculo reproducible en Python](review/2026-11-27/)
+- [Archivo de la web y del observatorio](https://www.spetrace.com/research-assets/semantic-field-science/archive/index.html) · [Inventario y huellas SHA-256](https://www.spetrace.com/research-assets/semantic-field-science/archive/manifest.json)
+- [Código de la web original, fijado en el último cambio del 11 de marzo](https://github.com/joinsnipe/semantic-field-science/tree/d753902047db042e722f1b44a37ec28a50f40f34)
 
-## Systemic Fragility Observatory
+[Descargar la web original completa en ZIP, con su código y los documentos de marzo](https://codeload.github.com/joinsnipe/semantic-field-science/zip/d753902047db042e722f1b44a37ec28a50f40f34)
 
-Monitor público de fragilidad sistémica global. Modelo Markov de 7 estados + simulación Monte Carlo (n=10.000) + 10 indicadores no convencionales que ningún dashboard institucional publica.
+## Cómo leer el observatorio económico
 
-| Métrica        | Valor                       | Estado  |
-| -------------- | --------------------------- | ------- |
-| α (fragilidad) | **0.776**                   | Crítico |
-| Estado         | **S1′** — Burbuja Sintética | Activo  |
-| T_med (S3)     | **3.1 meses**               | Alerta  |
-| P(S2+ 12m)     | **72.7%**                   | Crítico |
+La web conserva las lecturas de febrero y del 11 de marzo de 2026. Los indicadores, estados y escenarios corresponden a esos cortes. La revisión reconstruye la primera entrada en S3+ y la ocupación al cierre del mes con la matriz publicada, comprueba los promedios de febrero y marzo y contrasta un indicador observable durante la ventana de mayo. Las diferencias entre fuentes quedan documentadas junto con los cálculos y sus límites.
 
-## Caso de Estudio
+## Trabajos relacionados
 
-**Burbuja Sintética: Caso de Estudio sobre Fragilidad Sistémica Global (Feb 2026)**
+[SIO · libro blanco](https://www.spetrace.com/es/research?reading=sio-original) · [SPE Audit · auditoría temporal de respuestas de IA](https://www.spetrace.com/es/research/temporal-audit).
 
-Análisis técnico completo con modelo Markov, Monte Carlo, 10 indicadores no convencionales, micro-fisuras activas y ventana de convergencia mayo 2026.
+**Rubén Abella · Lanzarote** · [ruben@spetrace.com](mailto:ruben@spetrace.com)
 
-📊 [Descargar PDF](https://www.semanticfieldscience.org/docs/Burbuja_Sintetica_Caso_Estudio.pdf)
-
-## Productos del ecosistema
-
-- **[SPE Audit](https://speaudit.com)** — Integridad forense de cualquier archivo. Cápsulas Forenses criptográficas. Patente en curso.
-- **[SPE Trace](https://spetrace.com)** — Realidad semántica para empresas. D(t) = |S(t) − R(t)|. Patente en curso.
-
-## Stack
-
-- Next.js 14 (App Router)
-- TypeScript
-- Tailwind CSS
-- Deployed on Vercel
-
-## Autor
-
-**Rubén Abella** — Investigación independiente en dinámica del significado, auditoría de IA y fragilidad sistémica.
-
-- [LinkedIn](https://www.linkedin.com/in/rubénabella/)
-- contact@semanticfieldscience.org
-
-## Keywords
-
-`riesgo sistémico 2026` · `burbuja financiera 2026` · `fragilidad sistema financiero global` · `crisis financiera cuando` · `modelo Markov riesgo sistémico` · `indicadores crisis financiera no convencionales` · `burbuja sintética economía` · `systemic risk 2026` · `financial bubble 2026`
-
----
-
-_Este repositorio es público. El contenido puede ser compartido, citado y debatido libremente._
-
-_© 2026 Semantic Field Science_
+El contenido puede ser compartido, citado y debatido libremente. © 2026 Semantic Field Science.
