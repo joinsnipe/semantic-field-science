@@ -28,7 +28,7 @@ Una nota abierta del MCSH sobre los orígenes de Bitcoin, la autonomía y las de
 
 [Leer la nota en PDF](public/docs/Bitcoin_Libertad_y_Estructura_MCSH.pdf) · [Consultar el espacio del MCSH en TRACE](https://www.spetrace.com/es/research/semantic-field-science#bitcoin-libertad-y-estructura)
 
-**Trabajo de referencia.** Wark & Danaher, *La transición de la confianza. Bitcoin y las blockchains ante el cambio criptográfico*, dosier del 6 de diciembre de 2026, compartido por Daniel Wark F. Aguilar.
+**Trabajo de referencia.** Wark & Danaher, *La transición de la confianza. Bitcoin y las blockchains ante el cambio criptográfico*, dosier del 6 de diciembre de 2026, compartido por Daniel Wark F. Aguilar. [Leer el dosier original en PDF](public/docs/La_Transicion_de_la_Confianza_Wark_y_Danaher.pdf).
 
 ## Trabajos relacionados
 
