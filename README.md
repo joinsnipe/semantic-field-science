@@ -18,6 +18,18 @@ La investigación empezó con una pregunta sobre la plataforma de subastas Snipe
 
 La web conserva las lecturas de febrero y del 11 de marzo de 2026. Los indicadores, estados y escenarios corresponden a esos cortes. La revisión reconstruye la primera entrada en S3+ y la ocupación al cierre del mes con la matriz publicada, comprueba los promedios de febrero y marzo y contrasta un indicador observable durante la ventana de mayo. Las diferencias entre fuentes quedan documentadas junto con los cálculos y sus límites.
 
+## Notas abiertas
+
+### Bitcoin, libertad y estructura
+
+**Rubén Abella · 6 de diciembre de 2026**
+
+Una nota abierta del MCSH sobre los orígenes de Bitcoin, la autonomía y las dependencias que la condicionan. Las cinco líneas del documento quedan abiertas a fuentes, correcciones y casos que permitan contrastarlas.
+
+[Leer la nota en PDF](public/docs/Bitcoin_Libertad_y_Estructura_MCSH.pdf) · [Consultar el espacio del MCSH en TRACE](https://www.spetrace.com/es/research/semantic-field-science#bitcoin-libertad-y-estructura)
+
+**Trabajo de referencia.** Wark & Danaher, *La transición de la confianza. Bitcoin y las blockchains ante el cambio criptográfico*, dosier del 6 de diciembre de 2026, compartido por Daniel Wark F. Aguilar.
+
 ## Trabajos relacionados
 
 [SIO · libro blanco](https://www.spetrace.com/es/research?reading=sio-original) · [SPE Audit · auditoría temporal de respuestas de IA](https://www.spetrace.com/es/research/temporal-audit).
